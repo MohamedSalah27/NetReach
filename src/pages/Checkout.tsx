@@ -25,7 +25,7 @@ const COUPONS: Record<string, { type: 'percentage' | 'fixed'; value: number; des
   'JOVAN10': { type: 'percentage', value: 10, description: '10% off for new customers' },
   'SAVE20': { type: 'percentage', value: 20, description: '20% discount' },
   'HALF50': { type: 'percentage', value: 50, description: '50% off - Limited time!' },
-  'FIXED10': { type: 'fixed', value: 10, description: '$10 off your purchase' },
+  'FIXED10': { type: 'percentage', value: 10, description: '$10 off your purchase' },
   'FIXED25': { type: 'fixed', value: 25, description: '$25 discount' },
 };
 
