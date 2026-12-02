@@ -45,7 +45,7 @@ export const Privacy: React.FC = () => {
             </h2>
             <ul className="space-y-3 text-slate-300">
               <li>• Email address for delivery and communication</li>
-              <li>• Transaction details processed by Lemon Squeezy</li>
+              <li>• Transaction details processed by Cryptomus</li>
               <li>• Basic technical data (IP, browser type)</li>
             </ul>
           </section>
@@ -57,7 +57,7 @@ export const Privacy: React.FC = () => {
             </h2>
             <p className="text-slate-300 leading-relaxed">
               Payments are securely processed by
-              <strong className="text-white"> Lemon Squeezy </strong>.
+              <strong className="text-white">  Cryptomus </strong>.
               NetReach does not store credit card or payment details.
             </p>
           </section>

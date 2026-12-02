@@ -38,18 +38,19 @@ export const Terms: React.FC = () => {
             </p>
           </section>
 
-          {/* Merchant of Record */}
-          <section className="p-8 rounded-3xl bg-purple-500/5 border border-purple-500/20">
-            <h2 className="text-2xl font-bold mb-4 text-white">
-              Merchant of Record
-            </h2>
-            <p className="text-slate-300 leading-relaxed">
-              Payments for products sold on NetReach are processed by
-              <strong className="text-white"> Lemon Squeezy </strong>
-              as the Merchant of Record. Lemon Squeezy is responsible for
-              payment processing, tax handling, and transaction compliance.
-            </p>
-          </section>
+{/* Payment Processing */}
+<section className="p-8 rounded-3xl bg-purple-500/5 border border-purple-500/20">
+  <h2 className="text-2xl font-bold mb-4 text-white">
+    Payment Processing
+  </h2>
+  <p className="text-slate-300 leading-relaxed">
+    Payments for products sold on NetReach are processed through
+    <strong className="text-white"> Cryptomus </strong>
+    as a third-party cryptocurrency payment processor.
+    NetReach is responsible for product delivery, customer support,
+    and applicable tax obligations.
+  </p>
+</section>
 
           {/* Products */}
           <section className="p-8 rounded-3xl bg-white/5 border border-white/10">

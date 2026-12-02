@@ -33,8 +33,8 @@ export const RefundPolicy: React.FC = () => {
             <p className="text-slate-300 leading-relaxed">
               This Refund Policy explains how refunds are handled for purchases
               made through our platform. Payments are processed by
-              <strong className="text-white"> Lemon Squeezy </strong>
-              as the Merchant of Record.
+              <strong className="text-white"> Cryptomus </strong>
+              as a third-party cryptocurrency payment processor.
             </p>
           </div>
 
@@ -76,7 +76,7 @@ export const RefundPolicy: React.FC = () => {
                 due to the nature of digital content.
               </li>
               <li>
-                • Lemon Squeezy reserves the right to issue refunds at its
+                • Cryptomus reserves the right to issue refunds at its
                 discretion to prevent fraud or chargebacks.
               </li>
             </ul>
