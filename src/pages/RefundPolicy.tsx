@@ -76,9 +76,9 @@ export const RefundPolicy: React.FC = () => {
                 due to the nature of digital content.
               </li>
               <li>
-                • Cryptomus reserves the right to issue refunds at its
-                discretion to prevent fraud or chargebacks.
-              </li>
+  • NetReach reviews refund and replacement requests in
+  accordance with this policy and applicable law.
+</li>
             </ul>
           </div>
 
