@@ -47,8 +47,7 @@ export const Terms: React.FC = () => {
     Payments for products sold on NetReach are processed through
     <strong className="text-white"> Cryptomus </strong>
     as a third-party cryptocurrency payment processor.
-    NetReach is responsible for product delivery, customer support,
-    and applicable tax obligations.
+    NetReach is responsible for product delivery and customer support.
   </p>
 </section>
 
